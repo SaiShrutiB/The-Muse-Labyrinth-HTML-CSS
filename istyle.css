@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background-color: lavender;
+    color: #333;
+    text-align: center;
+}
+
+/* Marquee */
+.marquee {
+    background-color: #6a5acd;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.subtagline {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 18px;
+}
+
+.logo {
+    width: 200px;
+    margin: 20px 0;
+}
+
+.quote {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6a5acd;
+}
+
+/* Explore Section */
+.explore {
+    padding: 30px;
+}
+
+.explore h2 {
+    color: crimson;
+}
+
+.explore ul {
+    list-style: none;
+    padding: 0;
+}
+
+.explore li {
+    margin: 10px 0;
+}
+
+.explore a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+}
+
+.explore a:hover {
+    color: #6a5acd;
+}
+
+/* Resource */
+.resource {
+    padding: 20px;
+}
+
+.resource a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #6a5acd;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.resource a:hover {
+    background-color: #483d8b;
+}
+
+/* Footer */
+footer {
+    background-color: #eee;
+    padding: 15px;
+    margin-top: 30px;
+}
